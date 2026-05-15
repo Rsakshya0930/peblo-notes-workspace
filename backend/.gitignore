@@ -1,0 +1,31 @@
+# Environments
+venv/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs and Databases
+*.log
+*.sqlite3
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
